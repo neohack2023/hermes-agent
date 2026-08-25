@@ -1,0 +1,8 @@
+name: aios-bridge
+version: 0.1.0
+description: "AIOS bootstrap and governed routing for Hermes sessions connected to the user's Notion workspace."
+provides_hooks:
+  - pre_llm_call
+provides_commands:
+  - aios
+
